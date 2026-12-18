@@ -216,8 +216,8 @@
             ];
 
             $jarakIcons = [
-                'Dekat'  => ['icon' => 'bi-geo-alt',    'label' => 'Dekat',  'range' => '< 15 km dari pusat kota'],
-                'Sedang' => ['icon' => 'bi-signpost-2', 'label' => 'Sedang', 'range' => '15 – 30 km dari pusat kota'],
+                'Dekat'  => ['icon' => 'bi-geo-alt',    'label' => 'Dekat',  'range' => '< 20 km dari pusat kota'],
+                'Sedang' => ['icon' => 'bi-signpost-2', 'label' => 'Sedang', 'range' => '20 – 30 km dari pusat kota'],
                 'Jauh'   => ['icon' => 'bi-map',        'label' => 'Jauh',   'range' => '> 30 km dari pusat kota'],
             ];
         @endphp
