@@ -63,7 +63,7 @@ class AlurRekomendasiTest extends TestCase
             ->assertSee('0,8577');
     }
 
-    public function test_profil_diving_tinggi_jauh_merekomendasikan_kyoko_beach_dan_tegal_mas(): void
+    public function test_profil_diving_tinggi_jauh_merekomendasikan_pulau_tangkil_dan_tegal_mas(): void
     {
         $this->post('/rekomendasi', [
             'minat' => 'Diving',
@@ -73,6 +73,7 @@ class AlurRekomendasiTest extends TestCase
 
         $this->get('/rekomendasi')
             ->assertOk()
+            ->assertSee('Pulau Tangkil')
             ->assertSee('Pulau Tegal Mas');
     }
 
